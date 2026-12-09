@@ -24,6 +24,7 @@ A curated list of resources to help you prepare for your next data science inter
 * [How to Build a Data Science Resume That Gets You Interviews?](https://medium.com/geekculture/how-to-build-a-standing-out-resume-that-gets-you-data-science-interviews-a6f2972f4d92?sk=509be71fda26e025bd7f1b97b000011f)
 * [Crafting the Perfect Data Science Resume: 10 Common Mistakes to Steer Clear of](https://medium.com/geekculture/crafting-the-perfect-data-science-resume-10-common-mistakes-to-steer-clear-of-9c85cc0fe562?sk=0931c73cff1a4836566a0a0b2c60d7f7)
 * [How I Got 15 More Data Science Interviews in One Month?](https://medium.com/geekculture/i-got-15-more-data-science-interviews-with-these-5-tips-87ed03fdcfc7?sk=58484d64c38ee391c3586319b751aa9a)
+* [ATS Resume vs Job Description Match Grader (Tivrin)](https://tivrin.com/tools/jd-match)
 
 #### How to Build a Standing Out Portfolio ####
 * [The Importance of Having a Portfolio As a Data Scientist](https://pub.towardsai.net/the-importance-of-having-a-portfolio-as-a-data-scientist-94c0ef53be5e?sk=1c52a6cef0061c126db498cd3a6ec9f6)
@@ -48,6 +49,7 @@ A curated list of resources to help you prepare for your next data science inter
 * [What To Ask At The End of A Data Science Behavioral Interview?](https://medium.com/geekculture/what-to-ask-at-the-end-of-a-data-science-behavioral-interview-4bfe84e8b0f7?sk=07eb3e0da56b9d41cccb256c75bd7a43)
 * [Avoid These 3 Mistakes In Data Science Behavioral Interviews](https://medium.com/geekculture/avoid-these-3-mistakes-in-data-science-behavioral-interviews-bd7df699d8eb?sk=5db1167baef4ef7d969077500eaf2d71)
 * [Top 50+ Behavioral Data Science Interview Questions](https://medium.com/geekculture/top-50-behavioral-data-science-interview-questions-a038787ec7bf?sk=9c3f5aff6ec2312b8da0651cf90e6920)
+* [Role-Specific Interview Question Bank & STAR Answer Coach (Tivrin)](https://tivrin.com/tools/interview-prep)
 
 
 ## Technical Interview Preparation  ##
