@@ -1,6 +1,8 @@
 # Data-Science-Interview-Preparation-Resources
 A curated list of resources to help you prepare for your next data science interview.
 
+> **More at [To Data & Beyond](https://todatabeyond.com)**: [articles](https://todatabeyond.com/blog), [books](https://todatabeyond.com/books) and [courses](https://todatabeyond.com/courses) on AI, LLMs and data science from the author of this repository. Most of the articles listed below can also be read there, starting with [Top 100 Data Science Interview Questions & Answers](https://todatabeyond.com/blog/top-100-data-science-interview-questions-and-answers).
+
 [![GitHub license](https://img.shields.io/github/license/youssefHosni/Data-Science-Interview-Preperation-Resources.svg)](https://github.com/youssefHosni/Data-Science-Interview-Preperation-Resources/blob/master/LICENSE)
 [![GitHub contributors](https://img.shields.io/github/contributors/youssefHosni/Data-Science-Interview-Preperation-Resources.svg)](https://GitHub.com/youssefHosni/Data-Science-Interview-Preperation-Resources/graphs/contributors/)
 [![GitHub issues](https://img.shields.io/github/issues/youssefHosni/Data-Science-Interview-Preperation-Resources.svg)](https://GitHub.com/youssefHosni/Data-Science-Interview-Preperation-Resources/issues/)
