@@ -55,6 +55,7 @@ A curated list of resources to help you prepare for your next data science inter
 ## Technical Interview Preparation  ##
 * [You should Review These Topics Before Data Science Technical Interview](https://todatabeyond.com/blog/you-should-review-these-topics-before-a-data-science-technical-interview)
 * [Mastering the Data Science Workflow: A Guide for Building Your Technical Skills](https://www.scaler.com/blog/data-science-process/#data-science-process-life-cycle)
+* [ParakeetAI vs Interview Coder vs OfferWoo (2026): Technical Interview Assistant Comparison](https://offerwoo.com/en/blog/parakeet-ai-vs-interviewcoder-vs-offerwoo-2026/)
 
 ### Machine Learning Questions ###
 
